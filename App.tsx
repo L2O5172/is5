@@ -3,8 +3,8 @@ import React, { useState, useEffect, useCallback } from 'react';
 import type { Profile } from './types';
 
 // Constants from user-provided script
-const LIFF_ID = "2008276630-bYNjwMx7";
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz4grcQu5koBeqP0yhYbG5kg8FDmrD5KKoTOB1lbxRst9lmMYwkYndfm7mKcaPO4AApTQ/exec";
+const LIFF_ID = "2008344744-3ZzvyRDN";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwva5D0KzSDb1R9Z1oOwwnR74uHJ-NwRp7cAv0ERLHv_t9NYxSZnYqlwhY6fTSjgTVSLg/exec";
 const RESTAURANT_NAME = "無名牛排";
 
 type Status = 'initializing' | 'ready' | 'submitting' | 'success' | 'error';
