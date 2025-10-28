@@ -4,7 +4,7 @@ import type { Profile } from './types';
 
 // Constants from user-provided script
 const LIFF_ID = "2008276630-bYNjwMx7";
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyPmXtV5y2evMZTrz-KQPxH8uv8CkNVoVB2RjnGZM1HaI7FCisLRHr38H0ltRJPECP3MA/exec";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz4grcQu5koBeqP0yhYbG5kg8FDmrD5KKoTOB1lbxRst9lmMYwkYndfm7mKcaPO4AApTQ/exec";
 const RESTAURANT_NAME = "無名牛排";
 
 type Status = 'initializing' | 'ready' | 'submitting' | 'success' | 'error';
